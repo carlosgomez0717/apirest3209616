@@ -1,0 +1,25 @@
+###
+POST http://localhost:3000/api/users HTTP/1.1
+Content-Type: application/json
+
+{
+    "name":"Carolina6",
+    "age":20,
+    "email":"carolina7@gmail.com"
+}
+
+###
+GET http://localhost:3000/api/users/6913d7ab49f44a01d44922ca HTTP/1.1
+
+###
+PUT http://localhost:3000/api/users/6913d7ab49f44a01d44922ca HTTP/1.1
+Content-Type: application/json
+
+{
+    "name":"Hola",
+    "age":70,
+    "email":"carolinahhyyy7@gmail.com"
+}
+
+###
+DELETE http://localhost:3000/api/users/6913d7ab49f44a01d44922ca HTTP/1.1
